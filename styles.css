@@ -846,24 +846,6 @@ input:focus-visible {
     font-size: 0.66rem;
   }
 
-  .resource-card:nth-child(3) .resource-links,
-  .resource-card:nth-child(4) .resource-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.15rem 0.35rem;
-  }
-
-  .resource-card:nth-child(3) .resource-links li,
-  .resource-card:nth-child(4) .resource-links li {
-    border: 0;
-  }
-
-  .resource-card:nth-child(3) .resource-links a,
-  .resource-card:nth-child(4) .resource-links a {
-    display: inline-flex;
-    padding: 0.15rem 0;
-  }
-
   .closing-banner {
     align-items: center;
     gap: 0.75rem;
