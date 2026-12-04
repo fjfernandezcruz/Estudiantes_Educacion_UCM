@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Accede a los recursos para estudiantes de la Facultad de Educación de la Universidad Complutense de Madrid.">
+    <meta name="theme-color" content="#355668">
+    <title>Estudiantes | Facultad de Educación UCM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Hubot+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="page-title">
+        <div class="hero-inner">
+          <a class="brand" href="#inicio" aria-label="Facultad de Educación UCM - inicio">
+            <img class="brand-logo" src="assets/facultad-educacion-ucm-30-aniversario.png" alt="Logotipo de la Facultad de Educación de la UCM, 30 aniversario">
+            <span class="brand-copy">
+              <span class="brand-university">Universidad Complutense de Madrid</span>
+              <span class="brand-faculty">Facultad de Educación</span>
+            </span>
+          </a>
+          <h1 id="page-title">Estudiantes en Educación</h1>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="decoration-ring ring-one"></span>
+          <span class="decoration-ring ring-two"></span>
+          <span class="decoration-dot"></span>
+        </div>
+      </section>
+
+      <section class="quick-section" aria-label="Accesos rápidos">
+        <a class="quick-card" href="https://educacion.ucm.es/secretaria-de-estudiantes" target="_blank" rel="noopener noreferrer">
+          <span class="quick-icon quick-icon-doc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.75h7l4 4v12.5H7a2 2 0 0 1-2-2v-12.5a2 2 0 0 1 2-2Zm7 0v4h4M8.5 12h7m-7 3.5h7"/></svg></span>
+          <span class="quick-copy"><strong>Secretaría de Estudiantes</strong><span>Consulta los trámites académicos</span></span>
+          <span class="quick-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="quick-card" href="https://educacion.ucm.es/calendarios-y-horarios" target="_blank" rel="noopener noreferrer">
+          <span class="quick-icon quick-icon-chart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v15H4zM8 3v4m8-4v4M4 9h16M8 13h3m2 0h3m-8 3h3"/></svg></span>
+          <span class="quick-copy"><strong>Calendario y horarios</strong><span>Consulta clases y exámenes</span></span>
+          <span class="quick-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="quick-card" href="https://educacion.ucm.es/movilidad-1" target="_blank" rel="noopener noreferrer">
+          <span class="quick-icon quick-icon-message" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>
+          <span class="quick-copy"><strong>Movilidad e intercambio</strong><span>Descubre los programas disponibles</span></span>
+          <span class="quick-arrow" aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <section class="directory-section" id="explorar" aria-labelledby="directory-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="directory-title">Recursos para estudiantes</h2>
+            <p class="section-intro">Explora por tema o busca la información que necesitas. Los enlaces externos se abren en una nueva pestaña.</p>
+          </div>
+          <p class="resource-count" id="results-count" aria-live="polite" aria-atomic="true"></p>
+        </div>
+
+        <div class="search-panel">
+          <label class="search-box" for="resource-search">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            <span class="visually-hidden">Buscar en recursos para estudiantes</span>
+            <input id="resource-search" type="search" placeholder="Ej.: matrícula, horarios, movilidad…" autocomplete="off">
+          </label>
+          <div class="filter-row" role="group" aria-label="Filtrar por tema">
+            <button class="filter-chip is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="filter-chip" type="button" data-filter="tramites" aria-pressed="false">Trámites</button>
+            <button class="filter-chip" type="button" data-filter="calendario" aria-pressed="false">Calendario</button>
+            <button class="filter-chip" type="button" data-filter="movilidad" aria-pressed="false">Movilidad</button>
+            <button class="filter-chip" type="button" data-filter="participacion" aria-pressed="false">Participación</button>
+          </div>
+        </div>
+
+        <div class="resource-grid" id="resource-grid">
+          <article class="resource-card" data-category="tramites">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">01</span><span class="category-label">Trámites</span></div>
+            <h3>Secretaría de Estudiantes</h3>
+            <p>Consulta la información sobre matrícula y los trámites académicos de la Facultad.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/secretaria-de-estudiantes" target="_blank" rel="noopener noreferrer">Ir a Secretaría de Estudiantes <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="calendario">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">02</span><span class="category-label">Calendario</span></div>
+            <h3>Calendario, horarios y exámenes</h3>
+            <p>Consulta los calendarios académicos y los horarios de clases y exámenes.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/calendarios-y-horarios" target="_blank" rel="noopener noreferrer">Ver calendario, horarios y exámenes <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="movilidad">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">03</span><span class="category-label">Movilidad</span></div>
+            <h3>Programas de intercambio y movilidad nacional e internacional</h3>
+            <p>Encuentra información sobre los programas de movilidad y sus convocatorias.</p>
+            <ul class="resource-links">
+              <li><a href="https://educacion.ucm.es/movilidad-1" target="_blank" rel="noopener noreferrer">Consultar programas de movilidad <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+          <article class="resource-card" data-category="participacion">
+            <div class="card-topline"><span class="card-icon" aria-hidden="true">04</span><span class="category-label">Participación</span></div>
+            <h3>Delegación</h3>
+            <p>Conoce la representación estudiantil y las iniciativas de la Facultad.</p>
+            <ul class="resource-links">
+              <li><a href="https://www.ucm.es/delegacion-educacion/" target="_blank" rel="noopener noreferrer">Delegación de Estudiantes de Educación <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No encontramos resultados con esa búsqueda. Prueba con otra palabra o categoría.</p>
+      </section>
+
+      <section class="closing-banner" aria-labelledby="closing-title">
+        <div>
+          <p class="eyebrow">Más información</p>
+          <h2 id="closing-title">Consulta la página de estudiantes</h2>
+          <p>Accede a la información oficial de la Facultad de Educación.</p>
+        </div>
+        <a class="button button-light" href="https://educacion.ucm.es/estudiantes" target="_blank" rel="noopener noreferrer">Ir a estudiantes UCM <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="footer-brand" href="https://educacion.ucm.es/" target="_blank" rel="noopener noreferrer">Facultad de Educación <span>Universidad Complutense de Madrid</span></a>
+        <p>Estudiantes · Acceso a recursos institucionales</p>
+      </div>
+    </footer>
+  </body>
+</html>
